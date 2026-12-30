@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="V Rathish Kumar, web developer and cybersecurity student">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b2430"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="#0d1117"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect x="72" y="84" width="6" height="132" rx="3" fill="#2dd4bf"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="108" y="142" font-size="64" font-weight="700" fill="#f0f6fc">V Rathish Kumar</text>
+    <text x="110" y="196" font-size="30" fill="#9da7b3">Web Developer · Cybersecurity Student</text>
+  </g>
+  <g fill="none" stroke="#2dd4bf" stroke-width="3">
+    <rect x="980" y="90" width="120" height="120" rx="10"/>
+    <path d="M1004 90V68M1040 90V68M1076 90V68M1004 232V210M1040 232V210M1076 232V210M980 114H958M980 150H958M980 186H958M1122 114H1100M1122 150H1100M1122 186H1100"/>
+    <rect x="1016" y="144" width="48" height="38" rx="5"/>
+    <path d="M1026 144v-10a14 14 0 0 1 28 0v10"/>
+  </g>
+</svg>
